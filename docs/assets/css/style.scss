@@ -231,3 +231,106 @@ img { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 12px 30p
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+
+
+
+/* -------------------------------------------------------------------------- */
+/* Jekyll / Rouge block repair                                                */
+/* -------------------------------------------------------------------------- */
+
+.page-content .highlighter-rouge {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 1.6rem 0 2rem !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.page-content .highlighter-rouge > .highlight,
+.page-content div.highlight {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: visible !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.page-content .highlighter-rouge pre.highlight,
+.page-content pre {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 1.2rem 1.3rem !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  white-space: pre !important;
+  color: #e9f7fa !important;
+  border: 1px solid rgba(128, 212, 223, 0.2) !important;
+  border-radius: 13px !important;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(39, 166, 185, 0.08),
+      transparent 45%
+    ),
+    #0d2238 !important;
+  box-shadow: 0 12px 28px rgba(11, 31, 51, 0.15) !important;
+  font-family:
+    ui-monospace,
+    "SFMono-Regular",
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    monospace !important;
+}
+
+.page-content .highlighter-rouge pre.highlight code,
+.page-content pre code {
+  display: block !important;
+  width: max-content !important;
+  min-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: pre !important;
+  color: inherit !important;
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font-family: inherit !important;
+  line-height: 1.65 !important;
+}
+
+/* Display-math presentation */
+
+.page-content mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  max-width: 100%;
+  margin: 1.6rem 0 !important;
+  padding: 1.25rem 1.4rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(128, 212, 223, 0.11),
+      rgba(247, 250, 252, 0.96)
+    );
+  box-shadow: 0 8px 22px rgba(11, 31, 51, 0.055);
+}
+
+.page-content mjx-container[jax="SVG"] {
+  color: var(--navy);
+}
