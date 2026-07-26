@@ -93,26 +93,43 @@ After deterministic stability is established, test whether the latent predictor 
 
 ## Mathematical model
 
-The pressure-level atmosphere at time \(t\) is represented as a tensor with dimensions for variables, vertical levels, latitude, and longitude:
+The pressure-level atmosphere at time $t$ is represented as a tensor with dimensions for variables, vertical levels, latitude, and longitude:
 
-```text
-X_t ∈ R^(C × L × H × W)
-```
+$$
+\mathbf{X}_t
+\in
+\mathbb{R}^{C \times L \times H \times W}
+$$
 
 Surface and static fields are represented separately:
 
-```text
-S_t ∈ R^(C_s × H × W)
-B   ∈ R^(C_b × H × W)
-```
+$$
+\mathbf{S}_t
+\in
+\mathbb{R}^{C_s \times H \times W},
+\qquad
+\mathbf{B}
+\in
+\mathbb{R}^{C_b \times H \times W}
+$$
 
 A context window contains multiple recent atmospheric states. A trainable context encoder maps the visible history to latent tokens. An exponential-moving-average target encoder maps hidden or future atmospheric states to target tokens. A horizon-conditioned predictor estimates those target representations.
 
 The core objective minimizes distance between predicted and target embeddings while stopping gradients through the target encoder:
 
-```text
-L_JEPA = mean_k || z_hat_k - stop_gradient(z_target_k) ||_p
-```
+$$
+\mathcal{L}_{\mathrm{JEPA}}
+=
+\operatorname{mean}_{k}
+\left\|
+\widehat{\mathbf{z}}_k
+-
+\operatorname{stop\_gradient}
+\left(
+\mathbf{z}^{\mathrm{target}}_k
+\right)
+\right\|_p
+$$
 
 Collapse is not assumed away. The project measures latent variance, covariance, effective rank, singular values, token similarity, and downstream probe performance. Variance or covariance regularizers may be introduced only when those diagnostics justify them.
 
