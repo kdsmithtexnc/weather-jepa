@@ -1,0 +1,119 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weather-jepa"
+version = "0.1.0.dev0"
+description = "Joint-embedding atmospheric world-model research for transferable and uncertainty-aware weather representation learning."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Keith Smith" }
+]
+keywords = [
+    "weather forecasting",
+    "atmospheric science",
+    "machine learning",
+    "representation learning",
+    "JEPA",
+    "ERA5",
+    "WeatherBench"
+]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Atmospheric Science"
+]
+
+dependencies = [
+    "numpy>=2,<3",
+    "torch>=2.7,<3",
+    "xarray>=2024.1",
+    "zarr>=3.2,<4",
+    "dask[array]>=2024.1",
+    "pandas>=2.1",
+    "pydantic>=2.6",
+    "PyYAML>=6.0",
+    "fsspec>=2024.2"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.8",
+    "mypy>=1.10",
+    "pre-commit>=3.7",
+    "types-PyYAML>=6.0"
+]
+
+[project.urls]
+Homepage = "https://kdsmithtexnc.github.io/weather-jepa/"
+Repository = "https://github.com/kdsmithtexnc/weather-jepa"
+Documentation = "https://kdsmithtexnc.github.io/weather-jepa/"
+Issues = "https://github.com/kdsmithtexnc/weather-jepa/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["weather_jepa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--strict-config",
+    "--strict-markers"
+]
+
+[tool.coverage.run]
+branch = true
+source = ["weather_jepa"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+    "SIM",
+    "RUF"
+]
+ignore = []
+
+[tool.ruff.lint.isort]
+known-first-party = ["weather_jepa"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "lf"
+
+[tool.mypy]
+untyped_calls_exclude = ["torch"]
+python_version = "3.12"
+strict = true
+pretty = true
+show_error_codes = true
+warn_unused_configs = true
+files = ["src", "tests"]
