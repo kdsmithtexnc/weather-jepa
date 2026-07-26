@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% seo %}
+    <meta name="theme-color" content="#0b1f33">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-atmosphere" aria-hidden="true"></div>
+      <div class="header-inner">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a class="brand" href="{{ '/' | relative_url }}">
+            <span class="brand-mark" aria-hidden="true">
+              <span class="brand-orbit orbit-one"></span>
+              <span class="brand-orbit orbit-two"></span>
+              <span class="brand-core"></span>
+            </span>
+            <span>Weather-JEPA</span>
+          </a>
+
+          <div class="nav-links">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/project-management/north-star-plan.html' | relative_url }}">North-Star Plan</a>
+            <a href="{{ '/adr/0001-documentation-structure.html' | relative_url }}">Decisions</a>
+            {% if site.github.repository_url %}
+              <a class="nav-cta" href="{{ site.github.repository_url }}">GitHub Repository</a>
+            {% endif %}
+          </div>
+        </nav>
+
+        <div class="hero-meta">
+          <span class="status-badge">Open research</span>
+          <span class="status-badge warning">Research only</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+      <article class="page-content">
+        {{ content }}
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>Weather-JEPA</strong>
+          <p>Learning the atmosphere before predicting it.</p>
+        </div>
+        <div class="footer-note">
+          <p>Research software—not an operational forecasting or warning system.</p>
+          <p>&copy; {{ 'now' | date: '%Y' }} Weather-JEPA.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
