@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use Weather-JEPA, cite the versioned software release and associated publication."
+title: "Weather-JEPA"
+type: software
+authors:
+  - family-names: "Smith"
+    given-names: "Keith"
+repository-code: "https://github.com/kdsmithtexnc/weather-jepa"
+license: "Apache-2.0"
+keywords:
+  - weather forecasting
+  - joint-embedding predictive architecture
+  - representation learning
+  - atmospheric science
+  - machine learning

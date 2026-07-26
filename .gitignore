@@ -1,0 +1,72 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# Experiment trackers
+wandb/
+mlruns/
+lightning_logs/
+
+# Local data stores
+data/raw/
+data/interim/
+data/processed/
+data/cache/
+*.zarr/
+*.zarr.zip
+*.nc.tmp
+*.grib.tmp
+
+# Model artifacts and checkpoints
+checkpoints/
+artifacts/
+outputs/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.swp
+*~

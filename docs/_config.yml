@@ -1,0 +1,7 @@
+title: Weather-JEPA
+description: Joint-embedding atmospheric world-model research for transferable, uncertainty-aware weather representation learning.
+theme: minima
+markdown: kramdown
+url: "https://kdsmithtexnc.github.io"
+baseurl: "/weather-jepa"
+repository: "kdsmithtexnc/weather-jepa"
