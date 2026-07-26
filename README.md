@@ -885,6 +885,14 @@ See [`docs/adr/0001-documentation-structure.md`](docs/adr/0001-documentation-str
 
 ---
 
+## Research Artifacts
+
+- [Doctoral Literature Review](papers/literature-review/Weather_JEPA_Literature_Review.docx)
+- [North-Star Project Management Plan](docs/project-management/north-star-plan.md)
+- [Project Website](https://kdsmithtexnc.github.io/Yweather-jepa/)
+
+---
+
 ## Contributing
 
 Contributions will be accepted only when they preserve the project’s scientific controls and reproducibility requirements.
