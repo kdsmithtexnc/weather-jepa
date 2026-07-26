@@ -395,6 +395,13 @@ No model result will be presented before the data and software foundations can r
 
 ---
 
+## Research Artifacts
+
+- [Doctoral Literature Review (DOCX)]({{ site.github.repository_url }}/raw/main/papers/literature-review/Weather_JEPA_Literature_Review.docx)
+- [North-Star Project Management Plan]({{ site.baseurl }}/project-management/north-star-plan.html)
+
+---
+
 ## Open science
 
 Planned public artifacts include:
