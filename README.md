@@ -763,14 +763,14 @@ Notebooks may support exploration and communication. Production training logic m
 - sufficient storage for selected ERA5 subsets;
 - credentials for approved data sources where required.
 
-### Planned installation
+### Verified local installation
 
 ```bash
 git clone https://github.com/<kdsmithtexnc>/weather-jepa.git
 cd weather-jepa
 
-python -m venv .venv
-source .venv/bin/activate
+python -m venv venv
+source venv/bin/activate
 
 python -m pip install --upgrade pip
 python -m pip install -e ".[dev]"

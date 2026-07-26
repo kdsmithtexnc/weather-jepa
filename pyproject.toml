@@ -7,7 +7,7 @@ name = "weather-jepa"
 version = "0.1.0.dev0"
 description = "Joint-embedding atmospheric world-model research for transferable and uncertainty-aware weather representation learning."
 readme = "README.md"
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.12,<3.13"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [
@@ -34,10 +34,10 @@ classifiers = [
 ]
 
 dependencies = [
-    "numpy>=1.26",
-    "torch>=2.2",
+    "numpy>=2,<3",
+    "torch>=2.7,<3",
     "xarray>=2024.1",
-    "zarr>=2.18",
+    "zarr>=3.2,<4",
     "dask[array]>=2024.1",
     "pandas>=2.1",
     "pydantic>=2.6",
@@ -85,7 +85,7 @@ show_missing = true
 skip_covered = true
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py312"
 line-length = 100
 src = ["src", "tests"]
 
@@ -110,7 +110,8 @@ indent-style = "space"
 line-ending = "lf"
 
 [tool.mypy]
-python_version = "3.10"
+untyped_calls_exclude = ["torch"]
+python_version = "3.12"
 strict = true
 pretty = true
 show_error_codes = true
